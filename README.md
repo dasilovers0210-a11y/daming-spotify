@@ -54,7 +54,7 @@ Sumber asli: (https://www.kaggle.com/datasets/solomonameh/spotify-music-dataset?
 ```bash
 # 1. Clone repositori
 git clone https://github.com/dasilovers0210-a11y/daming-spotify
-cd NAMA-REPO
+cd daming-spotify
 
 # 2. (Disarankan) buat virtual environment
 python -m venv .venv
