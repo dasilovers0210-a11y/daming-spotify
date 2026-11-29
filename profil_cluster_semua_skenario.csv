@@ -1,0 +1,29 @@
+Skenario,Cluster,Jumlah Lagu,Fitur,Rata-rata
+A - Rhythm & Energy,0,574,danceability,0.3824031358885017
+A - Rhythm & Energy,0,574,energy,0.18603287108013936
+A - Rhythm & Energy,0,574,tempo,99.09202613240417
+A - Rhythm & Energy,1,2226,danceability,0.6951513926325247
+A - Rhythm & Energy,1,2226,energy,0.6561313566936208
+A - Rhythm & Energy,1,2226,tempo,122.84661006289308
+B - Karakteristik Audio,0,828,valence,0.2260442028985507
+B - Karakteristik Audio,0,828,acousticness,0.7222859404347827
+B - Karakteristik Audio,0,828,instrumentalness,0.7768395884057971
+B - Karakteristik Audio,0,828,speechiness,0.05976920289855073
+B - Karakteristik Audio,1,1972,valence,0.5488522312373225
+B - Karakteristik Audio,1,1972,acousticness,0.23148277378296145
+B - Karakteristik Audio,1,1972,instrumentalness,0.04869236604969574
+B - Karakteristik Audio,1,1972,speechiness,0.12945273833671397
+C - Semua Fitur,0,754,danceability,0.4660880636604774
+C - Semua Fitur,0,754,energy,0.22791812732095487
+C - Semua Fitur,0,754,tempo,108.32296419098144
+C - Semua Fitur,0,754,valence,0.2212072944297082
+C - Semua Fitur,0,754,acousticness,0.7968213395225465
+C - Semua Fitur,0,754,instrumentalness,0.7400300032360743
+C - Semua Fitur,0,754,speechiness,0.059509416445623346
+C - Semua Fitur,1,2046,danceability,0.6918260019550343
+C - Semua Fitur,1,2046,energy,0.6820532746823069
+C - Semua Fitur,1,2046,tempo,121.53463440860214
+C - Semua Fitur,1,2046,valence,0.5389593841642228
+C - Semua Fitur,1,2046,acousticness,0.22176612833822093
+C - Semua Fitur,1,2046,instrumentalness,0.08859330528347996
+C - Semua Fitur,1,2046,speechiness,0.1270281524926686

@@ -1,0 +1,164 @@
+Skenario,Cluster,Genre,Jumlah Lagu,Persentase dalam Cluster (%)
+A - Rhythm & Energy,0,ambient,100,17.421602787456447
+A - Rhythm & Energy,0,arabic,1,0.17421602787456447
+A - Rhythm & Energy,0,brazilian,2,0.34843205574912894
+A - Rhythm & Energy,0,classical,35,6.097560975609756
+A - Rhythm & Energy,0,country,1,0.17421602787456447
+A - Rhythm & Energy,0,electronic,69,12.020905923344948
+A - Rhythm & Energy,0,folk,15,2.6132404181184667
+A - Rhythm & Energy,0,gaming,14,2.4390243902439024
+A - Rhythm & Energy,0,gospel,3,0.5226480836236934
+A - Rhythm & Energy,0,hip-hop,1,0.17421602787456447
+A - Rhythm & Energy,0,indian,2,0.34843205574912894
+A - Rhythm & Energy,0,j-pop,1,0.17421602787456447
+A - Rhythm & Energy,0,jazz,35,6.097560975609756
+A - Rhythm & Energy,0,korean,6,1.0452961672473868
+A - Rhythm & Energy,0,latin,11,1.9163763066202089
+A - Rhythm & Energy,0,lofi,129,22.473867595818817
+A - Rhythm & Energy,0,mandopop,3,0.5226480836236934
+A - Rhythm & Energy,0,pop,16,2.7874564459930316
+A - Rhythm & Energy,0,r&b,4,0.6968641114982579
+A - Rhythm & Energy,0,rock,2,0.34843205574912894
+A - Rhythm & Energy,0,soul,9,1.5679442508710801
+A - Rhythm & Energy,0,wellness,80,13.937282229965156
+A - Rhythm & Energy,0,world,35,6.097560975609756
+A - Rhythm & Energy,1,afrobeats,72,3.234501347708895
+A - Rhythm & Energy,1,ambient,204,9.164420485175203
+A - Rhythm & Energy,1,arabic,128,5.750224618149147
+A - Rhythm & Energy,1,blues,2,0.08984725965858043
+A - Rhythm & Energy,1,brazilian,54,2.4258760107816713
+A - Rhythm & Energy,1,classical,3,0.13477088948787064
+A - Rhythm & Energy,1,country,1,0.04492362982929021
+A - Rhythm & Energy,1,disco,1,0.04492362982929021
+A - Rhythm & Energy,1,electronic,319,14.330637915543576
+A - Rhythm & Energy,1,folk,20,0.8984725965858041
+A - Rhythm & Energy,1,funk,22,0.9883198562443846
+A - Rhythm & Energy,1,gaming,80,3.5938903863432166
+A - Rhythm & Energy,1,gospel,31,1.3926325247079965
+A - Rhythm & Energy,1,hip-hop,229,10.287511230907457
+A - Rhythm & Energy,1,indian,32,1.4375561545372868
+A - Rhythm & Energy,1,indie,9,0.40431266846361186
+A - Rhythm & Energy,1,j-pop,22,0.9883198562443846
+A - Rhythm & Energy,1,jazz,67,3.009883198562444
+A - Rhythm & Energy,1,k-pop,17,0.7637017070979335
+A - Rhythm & Energy,1,korean,9,0.40431266846361186
+A - Rhythm & Energy,1,latin,278,12.488769092542677
+A - Rhythm & Energy,1,lofi,151,6.7834681042228215
+A - Rhythm & Energy,1,mandopop,11,0.4941599281221923
+A - Rhythm & Energy,1,metal,2,0.08984725965858043
+A - Rhythm & Energy,1,pop,175,7.861635220125786
+A - Rhythm & Energy,1,r&b,9,0.40431266846361186
+A - Rhythm & Energy,1,reggae,4,0.17969451931716085
+A - Rhythm & Energy,1,rock,73,3.279424977538185
+A - Rhythm & Energy,1,soca,4,0.17969451931716085
+A - Rhythm & Energy,1,soul,35,1.5723270440251573
+A - Rhythm & Energy,1,turkish,70,3.1446540880503147
+A - Rhythm & Energy,1,world,92,4.132973944294699
+B - Karakteristik Audio,0,afrobeats,7,0.8454106280193237
+B - Karakteristik Audio,0,ambient,84,10.144927536231885
+B - Karakteristik Audio,0,arabic,3,0.36231884057971014
+B - Karakteristik Audio,0,brazilian,2,0.24154589371980675
+B - Karakteristik Audio,0,classical,38,4.5893719806763285
+B - Karakteristik Audio,0,electronic,155,18.719806763285025
+B - Karakteristik Audio,0,folk,14,1.6908212560386473
+B - Karakteristik Audio,0,funk,2,0.24154589371980675
+B - Karakteristik Audio,0,gaming,20,2.4154589371980677
+B - Karakteristik Audio,0,gospel,1,0.12077294685990338
+B - Karakteristik Audio,0,hip-hop,2,0.24154589371980675
+B - Karakteristik Audio,0,indian,3,0.36231884057971014
+B - Karakteristik Audio,0,jazz,71,8.57487922705314
+B - Karakteristik Audio,0,korean,5,0.6038647342995169
+B - Karakteristik Audio,0,latin,7,0.8454106280193237
+B - Karakteristik Audio,0,lofi,263,31.76328502415459
+B - Karakteristik Audio,0,mandopop,3,0.36231884057971014
+B - Karakteristik Audio,0,pop,12,1.4492753623188406
+B - Karakteristik Audio,0,r&b,2,0.24154589371980675
+B - Karakteristik Audio,0,rock,3,0.36231884057971014
+B - Karakteristik Audio,0,soul,5,0.6038647342995169
+B - Karakteristik Audio,0,wellness,80,9.66183574879227
+B - Karakteristik Audio,0,world,46,5.555555555555555
+B - Karakteristik Audio,1,afrobeats,65,3.296146044624747
+B - Karakteristik Audio,1,ambient,220,11.156186612576064
+B - Karakteristik Audio,1,arabic,126,6.389452332657202
+B - Karakteristik Audio,1,blues,2,0.10141987829614604
+B - Karakteristik Audio,1,brazilian,54,2.738336713995943
+B - Karakteristik Audio,1,country,2,0.10141987829614604
+B - Karakteristik Audio,1,disco,1,0.05070993914807302
+B - Karakteristik Audio,1,electronic,233,11.815415821501015
+B - Karakteristik Audio,1,folk,21,1.0649087221095335
+B - Karakteristik Audio,1,funk,20,1.0141987829614605
+B - Karakteristik Audio,1,gaming,74,3.7525354969574036
+B - Karakteristik Audio,1,gospel,33,1.6734279918864097
+B - Karakteristik Audio,1,hip-hop,228,11.561866125760648
+B - Karakteristik Audio,1,indian,31,1.5720081135902637
+B - Karakteristik Audio,1,indie,9,0.4563894523326572
+B - Karakteristik Audio,1,j-pop,23,1.1663286004056794
+B - Karakteristik Audio,1,jazz,31,1.5720081135902637
+B - Karakteristik Audio,1,k-pop,17,0.8620689655172413
+B - Karakteristik Audio,1,korean,10,0.5070993914807302
+B - Karakteristik Audio,1,latin,282,14.300202839756594
+B - Karakteristik Audio,1,lofi,17,0.8620689655172413
+B - Karakteristik Audio,1,mandopop,11,0.5578093306288032
+B - Karakteristik Audio,1,metal,2,0.10141987829614604
+B - Karakteristik Audio,1,pop,179,9.077079107505071
+B - Karakteristik Audio,1,r&b,11,0.5578093306288032
+B - Karakteristik Audio,1,reggae,4,0.2028397565922921
+B - Karakteristik Audio,1,rock,72,3.6511156186612577
+B - Karakteristik Audio,1,soca,4,0.2028397565922921
+B - Karakteristik Audio,1,soul,39,1.9776876267748478
+B - Karakteristik Audio,1,turkish,70,3.5496957403651117
+B - Karakteristik Audio,1,world,81,4.107505070993915
+C - Semua Fitur,0,ambient,88,11.671087533156498
+C - Semua Fitur,0,arabic,3,0.3978779840848806
+C - Semua Fitur,0,brazilian,1,0.1326259946949602
+C - Semua Fitur,0,classical,37,4.907161803713528
+C - Semua Fitur,0,country,1,0.1326259946949602
+C - Semua Fitur,0,electronic,96,12.73209549071618
+C - Semua Fitur,0,folk,19,2.519893899204244
+C - Semua Fitur,0,gaming,15,1.989389920424403
+C - Semua Fitur,0,gospel,2,0.2652519893899204
+C - Semua Fitur,0,indian,4,0.5305039787798408
+C - Semua Fitur,0,j-pop,1,0.1326259946949602
+C - Semua Fitur,0,jazz,60,7.957559681697612
+C - Semua Fitur,0,korean,7,0.9283819628647214
+C - Semua Fitur,0,latin,12,1.5915119363395225
+C - Semua Fitur,0,lofi,252,33.42175066312997
+C - Semua Fitur,0,mandopop,5,0.6631299734748011
+C - Semua Fitur,0,pop,14,1.8567639257294428
+C - Semua Fitur,0,r&b,4,0.5305039787798408
+C - Semua Fitur,0,rock,2,0.2652519893899204
+C - Semua Fitur,0,soul,7,0.9283819628647214
+C - Semua Fitur,0,wellness,80,10.610079575596817
+C - Semua Fitur,0,world,44,5.835543766578249
+C - Semua Fitur,1,afrobeats,72,3.519061583577713
+C - Semua Fitur,1,ambient,216,10.557184750733137
+C - Semua Fitur,1,arabic,126,6.158357771260997
+C - Semua Fitur,1,blues,2,0.09775171065493646
+C - Semua Fitur,1,brazilian,55,2.6881720430107525
+C - Semua Fitur,1,classical,1,0.04887585532746823
+C - Semua Fitur,1,country,1,0.04887585532746823
+C - Semua Fitur,1,disco,1,0.04887585532746823
+C - Semua Fitur,1,electronic,292,14.271749755620725
+C - Semua Fitur,1,folk,16,0.7820136852394917
+C - Semua Fitur,1,funk,22,1.0752688172043012
+C - Semua Fitur,1,gaming,79,3.8611925708699903
+C - Semua Fitur,1,gospel,32,1.5640273704789833
+C - Semua Fitur,1,hip-hop,230,11.241446725317692
+C - Semua Fitur,1,indian,30,1.466275659824047
+C - Semua Fitur,1,indie,9,0.43988269794721413
+C - Semua Fitur,1,j-pop,22,1.0752688172043012
+C - Semua Fitur,1,jazz,42,2.0527859237536656
+C - Semua Fitur,1,k-pop,17,0.8308895405669598
+C - Semua Fitur,1,korean,8,0.39100684261974583
+C - Semua Fitur,1,latin,277,13.538611925708699
+C - Semua Fitur,1,lofi,28,1.3685239491691104
+C - Semua Fitur,1,mandopop,9,0.43988269794721413
+C - Semua Fitur,1,metal,2,0.09775171065493646
+C - Semua Fitur,1,pop,177,8.651026392961878
+C - Semua Fitur,1,r&b,9,0.43988269794721413
+C - Semua Fitur,1,reggae,4,0.19550342130987292
+C - Semua Fitur,1,rock,73,3.5679374389051812
+C - Semua Fitur,1,soca,4,0.19550342130987292
+C - Semua Fitur,1,soul,37,1.8084066471163247
+C - Semua Fitur,1,turkish,70,3.4213098729227758
+C - Semua Fitur,1,world,83,4.056695992179863
